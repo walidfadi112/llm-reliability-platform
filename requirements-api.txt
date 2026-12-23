@@ -1,0 +1,16 @@
+# Only what the API imports. Local dev still uses requirements.txt.
+# Local-first: chat via LiteLLM -> Ollama, embeddings via Ollama's HTTP API.
+# `openai` and `langfuse` are no longer needed (langfuse is optional tracing).
+
+fastapi==0.162.0
+uvicorn==0.54.0
+pydantic==2.13.4
+litellm==1.99.0
+httpx
+prometheus_client==0.26.0
+psycopg2-binary==2.9.12
+rank-bm25==0.2.2
+python-dotenv==1.2.2
+
+# Optional: uncomment to enable Langfuse tracing (also set the LANGFUSE_* keys)
+# langfuse==5.0.4
